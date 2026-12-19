@@ -1,0 +1,2763 @@
+{
+ "cases": [
+  {
+   "id": "case_basic",
+   "name": "Базовый кейс",
+   "price": 100,
+   "from": null,
+   "to": null,
+   "drops": [
+    {
+     "name": "Тег [Легенда]",
+     "type": "chat_tag",
+     "rarity": "legendary",
+     "color": "Magenta",
+     "chance": 0.5,
+     "image": ""
+    },
+    {
+     "name": "Тег [Киллер]",
+     "type": "chat_tag",
+     "rarity": "mythical",
+     "color": "Purple",
+     "chance": 1.5,
+     "image": ""
+    },
+    {
+     "name": "Красный ник",
+     "type": "name_color",
+     "rarity": "rare",
+     "color": "Red",
+     "chance": 5.0,
+     "image": ""
+    },
+    {
+     "name": "Тег [Снайпер]",
+     "type": "chat_tag",
+     "rarity": "rare",
+     "color": "Blue",
+     "chance": 8.0,
+     "image": ""
+    },
+    {
+     "name": "Зелёный ник",
+     "type": "name_color",
+     "rarity": "uncommon",
+     "color": "Green",
+     "chance": 20.0,
+     "image": ""
+    },
+    {
+     "name": "Тег [Игрок]",
+     "type": "chat_tag",
+     "rarity": "uncommon",
+     "color": "LightBlue",
+     "chance": 25.0,
+     "image": ""
+    },
+    {
+     "name": "Тег [Новичок]",
+     "type": "chat_tag",
+     "rarity": "common",
+     "color": "Grey",
+     "chance": 40.0,
+     "image": ""
+    }
+   ]
+  },
+  {
+   "id": "case_cosmetic",
+   "name": "Косметический кейс",
+   "price": 200,
+   "from": null,
+   "to": null,
+   "drops": [
+    {
+     "name": "Эффект убийства «Золотой взрыв»",
+     "type": "kill_effect",
+     "rarity": "ancient",
+     "color": "#ffc020",
+     "chance": 0.1,
+     "image": ""
+    },
+    {
+     "name": "Трейл «Радуга»",
+     "type": "trail",
+     "rarity": "ancient",
+     "color": "rainbow",
+     "chance": 0.2,
+     "image": ""
+    },
+    {
+     "name": "Сообщение о входе «Легенда»",
+     "type": "join_message",
+     "rarity": "legendary",
+     "color": "Magenta",
+     "chance": 0.4,
+     "image": ""
+    },
+    {
+     "name": "Эффект убийства «Кровавый столп»",
+     "type": "kill_effect",
+     "rarity": "legendary",
+     "color": "#ff2020",
+     "chance": 0.8,
+     "image": ""
+    },
+    {
+     "name": "Трейл «Золото»",
+     "type": "trail",
+     "rarity": "legendary",
+     "color": "#ffc020",
+     "chance": 1.5,
+     "image": ""
+    },
+    {
+     "name": "Окрас модели «Золото»",
+     "type": "player_color",
+     "rarity": "legendary",
+     "color": "#ffd060",
+     "chance": 2.0,
+     "image": ""
+    },
+    {
+     "name": "Сообщение о входе «VIP»",
+     "type": "join_message",
+     "rarity": "mythical",
+     "color": "Gold",
+     "chance": 5.0,
+     "image": ""
+    },
+    {
+     "name": "Эффект убийства «Столп света»",
+     "type": "kill_effect",
+     "rarity": "mythical",
+     "color": "#60b0ff",
+     "chance": 7.0,
+     "image": ""
+    },
+    {
+     "name": "Трейл «Токсин»",
+     "type": "trail",
+     "rarity": "mythical",
+     "color": "#40ff60",
+     "chance": 8.0,
+     "image": ""
+    },
+    {
+     "name": "Окрас модели «Токсин»",
+     "type": "player_color",
+     "rarity": "mythical",
+     "color": "#a0ff80",
+     "chance": 10.0,
+     "image": ""
+    },
+    {
+     "name": "Трейл «Лёд»",
+     "type": "trail",
+     "rarity": "rare",
+     "color": "#40a0ff",
+     "chance": 20.0,
+     "image": ""
+    },
+    {
+     "name": "Трейл «Пламя»",
+     "type": "trail",
+     "rarity": "rare",
+     "color": "#ff4020",
+     "chance": 20.0,
+     "image": ""
+    },
+    {
+     "name": "Окрас модели «Лёд»",
+     "type": "player_color",
+     "rarity": "rare",
+     "color": "#a0d8ff",
+     "chance": 25.0,
+     "image": ""
+    }
+   ]
+  },
+  {
+   "id": "case_weapon",
+   "name": "Оружейный кейс",
+   "price": 250,
+   "from": null,
+   "to": null,
+   "drops": [
+    {
+     "name": "★ Скелетный нож",
+     "type": "knife",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 0.5,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_knife_skeleton.png"
+    },
+    {
+     "name": "AWP | Азимов",
+     "type": "valve_skin",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 2.5,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_awp-279.png"
+    },
+    {
+     "name": "AK-47 | Красная линия",
+     "type": "valve_skin",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 6.0,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_ak47-282.png"
+    },
+    {
+     "name": "M4A1-S | Скоростной зверь",
+     "type": "valve_skin",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 6.0,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_m4a1_silencer-430.png"
+    },
+    {
+     "name": "Desert Eagle | Пламя",
+     "type": "valve_skin",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 20.0,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_deagle-37.png"
+    },
+    {
+     "name": "USP-S | Подтвержденное убийство",
+     "type": "valve_skin",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 20.0,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_usp_silencer-504.png"
+    },
+    {
+     "name": "Glock-18 | Градиент",
+     "type": "valve_skin",
+     "rarity": "rare",
+     "color": "",
+     "chance": 45.0,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_glock-38.png"
+    }
+   ]
+  },
+  {
+   "id": "case_collector",
+   "name": "Коллекционный кейс",
+   "price": 150,
+   "from": null,
+   "to": null,
+   "drops": [
+    {
+     "name": "Набор музыки | Hotline Miami",
+     "type": "music",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 0.803,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/music_kit-15.png"
+    },
+    {
+     "name": "Набор музыки | Scarlxrd — King, Scar",
+     "type": "music",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 0.803,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/music_kit-41.png"
+    },
+    {
+     "name": "Наклейка | Корона (металлическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 1.205,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-37.png"
+    },
+    {
+     "name": "Набор музыки | Feed Me — High Noon",
+     "type": "music",
+     "rarity": "rare",
+     "color": "",
+     "chance": 3.213,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/music_kit-7.png"
+    },
+    {
+     "name": "Набор музыки | AWOLNATION — I Am",
+     "type": "music",
+     "rarity": "rare",
+     "color": "",
+     "chance": 3.213,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/music_kit-24.png"
+    },
+    {
+     "name": "Значок: Лямбда",
+     "type": "pin",
+     "rarity": "rare",
+     "color": "",
+     "chance": 4.016,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/collectible-4687.png"
+    },
+    {
+     "name": "Значок: Альянс",
+     "type": "pin",
+     "rarity": "rare",
+     "color": "",
+     "chance": 4.016,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/collectible-4689.png"
+    },
+    {
+     "name": "Брелок | Крошка Ава",
+     "type": "keychain",
+     "rarity": "rare",
+     "color": "",
+     "chance": 6.426,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/keychain-1.png"
+    },
+    {
+     "name": "Наклейка | Козырные тузы (голографическая)",
+     "type": "sticker",
+     "rarity": "rare",
+     "color": "",
+     "chance": 8.032,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-15.png"
+    },
+    {
+     "name": "Значок: Рисунок хедкраба",
+     "type": "pin",
+     "rarity": "uncommon",
+     "color": "",
+     "chance": 12.048,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/collectible-4685.png"
+    },
+    {
+     "name": "Значок: Вортигонт",
+     "type": "pin",
+     "rarity": "uncommon",
+     "color": "",
+     "chance": 12.048,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/collectible-4684.png"
+    },
+    {
+     "name": "Брелок | Бешеный банан",
+     "type": "keychain",
+     "rarity": "uncommon",
+     "color": "",
+     "chance": 20.08,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/keychain-2.png"
+    },
+    {
+     "name": "Наклейка | Bish (голографическая)",
+     "type": "sticker",
+     "rarity": "uncommon",
+     "color": "",
+     "chance": 24.096,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-31.png"
+    }
+   ]
+  },
+  {
+   "id": "case_agents",
+   "name": "Кейс агентов",
+   "price": 400,
+   "from": null,
+   "to": null,
+   "drops": [
+    {
+     "name": "Сэр «Чёртов Майами» Дэррил",
+     "type": "agent",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 1.961,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/agent-4726.png"
+    },
+    {
+     "name": "«Черничный» Бакшот",
+     "type": "agent",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 1.961,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/agent-4619.png"
+    },
+    {
+     "name": "Особый агент Ава",
+     "type": "agent",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 1.961,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/agent-5308.png"
+    },
+    {
+     "name": "Крошка Кев",
+     "type": "agent",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 11.765,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/agent-4728.png"
+    },
+    {
+     "name": "Резан Красный",
+     "type": "agent",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 11.765,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/agent-4718.png"
+    },
+    {
+     "name": "«Дважды» Маккой",
+     "type": "agent",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 11.765,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/agent-4680.png"
+    },
+    {
+     "name": "Мясник",
+     "type": "agent",
+     "rarity": "rare",
+     "color": "",
+     "chance": 29.412,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/agent-5207.png"
+    },
+    {
+     "name": "Сержант Бомбсон",
+     "type": "agent",
+     "rarity": "rare",
+     "color": "",
+     "chance": 29.412,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/agent-4715.png"
+    }
+   ]
+  },
+  {
+   "id": "case_gloves",
+   "name": "Кейс перчаток",
+   "price": 800,
+   "from": null,
+   "to": null,
+   "drops": [
+    {
+     "name": "★ Спортивные перчатки | Ящик Пандоры",
+     "type": "gloves",
+     "rarity": "gold",
+     "color": "",
+     "chance": 5.0,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sporty_gloves-10037.png"
+    },
+    {
+     "name": "★ Перчатки спецназа | Градиент",
+     "type": "gloves",
+     "rarity": "gold",
+     "color": "",
+     "chance": 10.0,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/specialist_gloves-10063.png"
+    },
+    {
+     "name": "★ Перчатки спецназа | Кровавое кимоно",
+     "type": "gloves",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 25.0,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/specialist_gloves-10033.png"
+    },
+    {
+     "name": "★ Мотоциклетные перчатки | БУХ!",
+     "type": "gloves",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 30.0,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/motorcycle_gloves-10049.png"
+    },
+    {
+     "name": "★ Перчатки «Гидра» | Изумруд",
+     "type": "gloves",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 30.0,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/studded_hydra_gloves-10057.png"
+    }
+   ]
+  },
+  {
+   "id": "case_knives",
+   "name": "Кейс ножей",
+   "price": 1000,
+   "from": null,
+   "to": null,
+   "drops": [
+    {
+     "name": "★ Керамбит | Волны",
+     "type": "knife",
+     "rarity": "gold",
+     "color": "",
+     "chance": 2.0,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_knife_karambit-418.png"
+    },
+    {
+     "name": "★ Керамбит | Градиент",
+     "type": "knife",
+     "rarity": "gold",
+     "color": "",
+     "chance": 3.0,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_knife_karambit-38.png"
+    },
+    {
+     "name": "★ Нож-бабочка | Зуб тигра",
+     "type": "knife",
+     "rarity": "gold",
+     "color": "",
+     "chance": 7.0,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_knife_butterfly-409.png"
+    },
+    {
+     "name": "★ Штык-нож M9 | Мраморный градиент",
+     "type": "knife",
+     "rarity": "gold",
+     "color": "",
+     "chance": 8.0,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_knife_m9_bayonet-413.png"
+    },
+    {
+     "name": "★ Штык-нож | Убийство",
+     "type": "knife",
+     "rarity": "gold",
+     "color": "",
+     "chance": 20.0,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_bayonet-59.png"
+    },
+    {
+     "name": "★ Скелетный нож",
+     "type": "knife",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 30.0,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_knife_skeleton.png"
+    },
+    {
+     "name": "★ Складной нож | Кровавая паутина",
+     "type": "knife",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 30.0,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_knife_flip-12.png"
+    }
+   ]
+  },
+  {
+   "id": "case_elite",
+   "name": "Элитный кейс",
+   "price": 600,
+   "from": null,
+   "to": null,
+   "drops": [
+    {
+     "name": "Тег [Бог]",
+     "type": "chat_tag",
+     "rarity": "gold",
+     "color": "Gold",
+     "chance": 0.503,
+     "image": ""
+    },
+    {
+     "name": "Трейл «Радуга»",
+     "type": "trail",
+     "rarity": "ancient",
+     "color": "rainbow",
+     "chance": 1.508,
+     "image": ""
+    },
+    {
+     "name": "AWP | Азимов",
+     "type": "valve_skin",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 4.523,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_awp-279.png"
+    },
+    {
+     "name": "Трейл «Золото»",
+     "type": "trail",
+     "rarity": "legendary",
+     "color": "#ffc020",
+     "chance": 8.04,
+     "image": ""
+    },
+    {
+     "name": "Золотой ник",
+     "type": "name_color",
+     "rarity": "legendary",
+     "color": "Gold",
+     "chance": 10.05,
+     "image": ""
+    },
+    {
+     "name": "Тег [Легенда]",
+     "type": "chat_tag",
+     "rarity": "legendary",
+     "color": "Magenta",
+     "chance": 15.075,
+     "image": ""
+    },
+    {
+     "name": "Фиолетовый ник",
+     "type": "name_color",
+     "rarity": "mythical",
+     "color": "Purple",
+     "chance": 25.126,
+     "image": ""
+    },
+    {
+     "name": "Тег [Киллер]",
+     "type": "chat_tag",
+     "rarity": "mythical",
+     "color": "Purple",
+     "chance": 35.176,
+     "image": ""
+    }
+   ]
+  },
+  {
+   "id": "case_names",
+   "name": "Кейс ников",
+   "price": 300,
+   "from": null,
+   "to": null,
+   "drops": [
+    {
+     "name": "Тег [RGB]",
+     "type": "chat_tag",
+     "rarity": "ancient",
+     "color": "rainbow",
+     "chance": 0.391,
+     "image": ""
+    },
+    {
+     "name": "RGB-ник «Радуга»",
+     "type": "name_color",
+     "rarity": "ancient",
+     "color": "rainbow",
+     "chance": 0.587,
+     "image": ""
+    },
+    {
+     "name": "Градиентный ник «Золото»",
+     "type": "name_color",
+     "rarity": "ancient",
+     "color": "gold",
+     "chance": 0.782,
+     "image": ""
+    },
+    {
+     "name": "Тег [Огонь]",
+     "type": "chat_tag",
+     "rarity": "legendary",
+     "color": "fire",
+     "chance": 2.444,
+     "image": ""
+    },
+    {
+     "name": "Градиентный ник «Пламя»",
+     "type": "name_color",
+     "rarity": "legendary",
+     "color": "fire",
+     "chance": 2.933,
+     "image": ""
+    },
+    {
+     "name": "Градиентный ник «Лёд»",
+     "type": "name_color",
+     "rarity": "legendary",
+     "color": "ice",
+     "chance": 2.933,
+     "image": ""
+    },
+    {
+     "name": "Градиентный ник «Закат»",
+     "type": "name_color",
+     "rarity": "legendary",
+     "color": "sunset",
+     "chance": 2.933,
+     "image": ""
+    },
+    {
+     "name": "RGB-ник «Мигалка»",
+     "type": "name_color",
+     "rarity": "legendary",
+     "color": "police",
+     "chance": 2.933,
+     "image": ""
+    },
+    {
+     "name": "Золотой ник",
+     "type": "name_color",
+     "rarity": "legendary",
+     "color": "Gold",
+     "chance": 4.888,
+     "image": ""
+    },
+    {
+     "name": "Градиентный ник «Токсин»",
+     "type": "name_color",
+     "rarity": "mythical",
+     "color": "toxic",
+     "chance": 7.82,
+     "image": ""
+    },
+    {
+     "name": "Градиентный ник «Океан»",
+     "type": "name_color",
+     "rarity": "mythical",
+     "color": "ocean",
+     "chance": 7.82,
+     "image": ""
+    },
+    {
+     "name": "RGB-ник «Конфета»",
+     "type": "name_color",
+     "rarity": "mythical",
+     "color": "candy",
+     "chance": 7.82,
+     "image": ""
+    },
+    {
+     "name": "Фиолетовый ник",
+     "type": "name_color",
+     "rarity": "mythical",
+     "color": "Purple",
+     "chance": 11.73,
+     "image": ""
+    },
+    {
+     "name": "Красный ник",
+     "type": "name_color",
+     "rarity": "rare",
+     "color": "Red",
+     "chance": 19.55,
+     "image": ""
+    },
+    {
+     "name": "Зелёный ник",
+     "type": "name_color",
+     "rarity": "uncommon",
+     "color": "Green",
+     "chance": 24.438,
+     "image": ""
+    }
+   ]
+  },
+  {
+   "id": "capsule_basic",
+   "name": "Капсула наклеек",
+   "price": 80,
+   "from": null,
+   "to": null,
+   "drops": [
+    {
+     "name": "Наклейка | Ancient (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 0.027,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-1689.png"
+    },
+    {
+     "name": "Наклейка | Dust II (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 0.027,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-1690.png"
+    },
+    {
+     "name": "Наклейка | Nuke (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 0.027,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-1693.png"
+    },
+    {
+     "name": "Наклейка | Vertigo (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 0.027,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-1695.png"
+    },
+    {
+     "name": "Наклейка | Последняя Вэнс (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 0.027,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4612.png"
+    },
+    {
+     "name": "Наклейка | Здоровье (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 0.027,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4613.png"
+    },
+    {
+     "name": "Наклейка | Привет, AUG (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 0.027,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4652.png"
+    },
+    {
+     "name": "Наклейка | Привет, AWP (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 0.027,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4654.png"
+    },
+    {
+     "name": "Наклейка | Привет, ПП-19 «Бизон» (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 0.027,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4656.png"
+    },
+    {
+     "name": "Наклейка | Привет, CZ75-Auto (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 0.027,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4658.png"
+    },
+    {
+     "name": "Наклейка | Привет, FAMAS (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 0.027,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4660.png"
+    },
+    {
+     "name": "Наклейка | Привет, «Галиль» (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 0.027,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4662.png"
+    },
+    {
+     "name": "Наклейка | Привет, MAC-10 (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 0.027,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4668.png"
+    },
+    {
+     "name": "Наклейка | Привет, XM1014 (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 0.027,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4680.png"
+    },
+    {
+     "name": "Наклейка | Overpass (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 0.027,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-7890.png"
+    },
+    {
+     "name": "Наклейка | Чертова дюжина (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.109,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-26.png"
+    },
+    {
+     "name": "Наклейка | Круть (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.109,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-115.png"
+    },
+    {
+     "name": "Наклейка | Подрывник (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.109,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-272.png"
+    },
+    {
+     "name": "Наклейка | Кот удачи (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.109,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-279.png"
+    },
+    {
+     "name": "Наклейка | Бесшумный ниндзя (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.109,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-360.png"
+    },
+    {
+     "name": "Наклейка | Модный карп (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.109,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-2392.png"
+    },
+    {
+     "name": "Наклейка | Дракон-защитник (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.109,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-2394.png"
+    },
+    {
+     "name": "Наклейка | ИИ ПАК (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.109,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4918.png"
+    },
+    {
+     "name": "Наклейка | Большая волна (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.109,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4936.png"
+    },
+    {
+     "name": "Наклейка | Сёрфер-К — россыпь наклеек (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.109,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4950.png"
+    },
+    {
+     "name": "Наклейка | Камень, ножницы, бумага (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.109,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-5270.png"
+    },
+    {
+     "name": "Наклейка | Затерянные в дыму (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.109,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-7234.png"
+    },
+    {
+     "name": "Наклейка | Заводская упаковка (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.109,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-7252.png"
+    },
+    {
+     "name": "Наклейка | Разряд молнии (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.109,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-7902.png"
+    },
+    {
+     "name": "Наклейка | Взято не напрокат (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.109,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-9471.png"
+    },
+    {
+     "name": "Наклейка | Взгляд в небеса (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.109,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-9472.png"
+    },
+    {
+     "name": "Наклейка | Как новенький (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.109,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-9473.png"
+    },
+    {
+     "name": "Наклейка | Банан безумия (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.109,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-10334.png"
+    },
+    {
+     "name": "Наклейка | Брелки на удачу (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.109,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-10361.png"
+    },
+    {
+     "name": "Наклейка | Поп-звёздочка (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.109,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-11228.png"
+    },
+    {
+     "name": "Наклейка | Дистопический взгляд (лентикулярная)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.109,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-7245.png"
+    },
+    {
+     "name": "Наклейка | Ехидные глаза (лентикулярная)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.109,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-7918.png"
+    },
+    {
+     "name": "Наклейка | Рубиновая волна (лентикулярная)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.109,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-7926.png"
+    },
+    {
+     "name": "Наклейка | Неоновый СЦИ (лентикулярная)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.109,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-9478.png"
+    },
+    {
+     "name": "Наклейка | Пулетай (лентикулярная)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.109,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-9479.png"
+    },
+    {
+     "name": "Наклейка | Ананас на пицце (лентикулярная)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.109,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-10339.png"
+    },
+    {
+     "name": "Наклейка | Перцовая картечь (лентикулярная)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.109,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-10340.png"
+    },
+    {
+     "name": "Наклейка | НИТРО! (лентикулярная)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.109,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-10368.png"
+    },
+    {
+     "name": "Наклейка | Тусовщик (лентикулярная)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.109,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-11224.png"
+    },
+    {
+     "name": "Наклейка | Электрик-авеню (лентикулярная)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.109,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-11233.png"
+    },
+    {
+     "name": "Наклейка | Командная работа (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 0.41,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-116.png"
+    },
+    {
+     "name": "Наклейка | Борис (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 0.41,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-1632.png"
+    },
+    {
+     "name": "Наклейка | Джоан (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 0.41,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-1638.png"
+    },
+    {
+     "name": "Наклейка | Ненасытное пламя (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 0.41,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-2929.png"
+    },
+    {
+     "name": "Наклейка | Скрытный убийца (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 0.41,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4543.png"
+    },
+    {
+     "name": "Наклейка | Мастер Чиф (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 0.41,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4544.png"
+    },
+    {
+     "name": "Наклейка | Крепкие объятия (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 0.41,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4609.png"
+    },
+    {
+     "name": "Наклейка | Плохо нарисованная курица (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 0.41,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4810.png"
+    },
+    {
+     "name": "Наклейка | Плохо нарисованный агент ФБР (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 0.41,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4811.png"
+    },
+    {
+     "name": "Наклейка | Арбузная плавность (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 0.41,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4855.png"
+    },
+    {
+     "name": "Наклейка | Арбузное течение (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 0.41,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4861.png"
+    },
+    {
+     "name": "Наклейка | Арбузный стрейф (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 0.41,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4870.png"
+    },
+    {
+     "name": "Наклейка | Кристальный стрейф (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 0.41,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4871.png"
+    },
+    {
+     "name": "Наклейка | Я тебя вижу (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 0.41,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4897.png"
+    },
+    {
+     "name": "Наклейка | Среда выполнения (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 0.41,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4899.png"
+    },
+    {
+     "name": "Наклейка | Жидкий огонь (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 0.41,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4934.png"
+    },
+    {
+     "name": "Наклейка | Департамент тихих лапок (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 0.41,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-5264.png"
+    },
+    {
+     "name": "Наклейка | Раш террориста (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 0.41,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-5265.png"
+    },
+    {
+     "name": "Наклейка | cbble (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 0.41,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-5937.png"
+    },
+    {
+     "name": "Наклейка | Дымный угар (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 0.41,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-5940.png"
+    },
+    {
+     "name": "Наклейка | Скажи «сыр» (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 0.41,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-7915.png"
+    },
+    {
+     "name": "Наклейка | Ножевая серия (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 0.41,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-10329.png"
+    },
+    {
+     "name": "Наклейка | Контроль качества (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 0.41,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-10332.png"
+    },
+    {
+     "name": "Наклейка | Ультрафруктовый (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 0.41,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-10333.png"
+    },
+    {
+     "name": "Наклейка | Запуск двигателя (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 0.41,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-10355.png"
+    },
+    {
+     "name": "Наклейка | Синий самоцвет (с блёстками)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 0.41,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-5935.png"
+    },
+    {
+     "name": "Наклейка | Взрывная сила (с блёстками)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 0.41,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-7899.png"
+    },
+    {
+     "name": "Наклейка | След от взрыва (с блёстками)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 0.41,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-7900.png"
+    },
+    {
+     "name": "Наклейка | Следы спецназа (с блёстками)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 0.41,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-9463.png"
+    },
+    {
+     "name": "Наклейка | Перегрузка (с блёстками)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 0.41,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-9464.png"
+    },
+    {
+     "name": "Наклейка | Эйсника (с блёстками)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 0.41,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-10326.png"
+    },
+    {
+     "name": "Наклейка | А по яблочку (с блёстками)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 0.41,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-10327.png"
+    },
+    {
+     "name": "Наклейка | Большая красная ракета (с блёстками)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 0.41,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-11216.png"
+    },
+    {
+     "name": "Наклейка | Без башни (с блёстками)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 0.41,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-11217.png"
+    },
+    {
+     "name": "Наклейка | Череп-ушки (с блёстками)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 0.41,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-11219.png"
+    },
+    {
+     "name": "Наклейка | Синяя снежинка",
+     "type": "sticker",
+     "rarity": "rare",
+     "color": "",
+     "chance": 2.732,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-5.png"
+    },
+    {
+     "name": "Наклейка | Грозный",
+     "type": "sticker",
+     "rarity": "rare",
+     "color": "",
+     "chance": 2.732,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-19.png"
+    },
+    {
+     "name": "Наклейка | Щелбан",
+     "type": "sticker",
+     "rarity": "rare",
+     "color": "",
+     "chance": 2.732,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-273.png"
+    },
+    {
+     "name": "Наклейка | Робо",
+     "type": "sticker",
+     "rarity": "rare",
+     "color": "",
+     "chance": 2.732,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-280.png"
+    },
+    {
+     "name": "Наклейка | Бесшумный ниндзя",
+     "type": "sticker",
+     "rarity": "rare",
+     "color": "",
+     "chance": 2.732,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-359.png"
+    },
+    {
+     "name": "Наклейка | Страна AWP",
+     "type": "sticker",
+     "rarity": "rare",
+     "color": "",
+     "chance": 2.732,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-370.png"
+    },
+    {
+     "name": "Наклейка | Бесшумный сапер",
+     "type": "sticker",
+     "rarity": "rare",
+     "color": "",
+     "chance": 2.732,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-375.png"
+    },
+    {
+     "name": "Наклейка | Мариетта",
+     "type": "sticker",
+     "rarity": "rare",
+     "color": "",
+     "chance": 2.732,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-965.png"
+    },
+    {
+     "name": "Наклейка | Снайпер",
+     "type": "sticker",
+     "rarity": "rare",
+     "color": "",
+     "chance": 2.732,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-989.png"
+    },
+    {
+     "name": "Наклейка | Код «Дружба»",
+     "type": "sticker",
+     "rarity": "rare",
+     "color": "",
+     "chance": 2.732,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4518.png"
+    },
+    {
+     "name": "Наклейка | Легенда",
+     "type": "sticker",
+     "rarity": "rare",
+     "color": "",
+     "chance": 2.732,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4539.png"
+    },
+    {
+     "name": "Наклейка | Ересь",
+     "type": "sticker",
+     "rarity": "rare",
+     "color": "",
+     "chance": 2.732,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4617.png"
+    },
+    {
+     "name": "Наклейка | Привет, ПП-19 «Бизон»",
+     "type": "sticker",
+     "rarity": "rare",
+     "color": "",
+     "chance": 2.732,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4655.png"
+    },
+    {
+     "name": "Наклейка | Жёлтый рыбозуб",
+     "type": "sticker",
+     "rarity": "rare",
+     "color": "",
+     "chance": 2.732,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4821.png"
+    },
+    {
+     "name": "Наклейка | Закатный рыбокол",
+     "type": "sticker",
+     "rarity": "rare",
+     "color": "",
+     "chance": 2.732,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4848.png"
+    },
+    {
+     "name": "Наклейка | Доктор Душка",
+     "type": "sticker",
+     "rarity": "rare",
+     "color": "",
+     "chance": 2.732,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4883.png"
+    },
+    {
+     "name": "Наклейка | Большая волна",
+     "type": "sticker",
+     "rarity": "rare",
+     "color": "",
+     "chance": 2.732,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4925.png"
+    },
+    {
+     "name": "Наклейка | Цыплячья грубость",
+     "type": "sticker",
+     "rarity": "rare",
+     "color": "",
+     "chance": 2.732,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-5251.png"
+    },
+    {
+     "name": "Наклейка | Гонка вооружений",
+     "type": "sticker",
+     "rarity": "rare",
+     "color": "",
+     "chance": 2.732,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-5896.png"
+    },
+    {
+     "name": "Наклейка | Свободный выгул",
+     "type": "sticker",
+     "rarity": "rare",
+     "color": "",
+     "chance": 2.732,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-5916.png"
+    },
+    {
+     "name": "Наклейка | Огненный шар",
+     "type": "sticker",
+     "rarity": "rare",
+     "color": "",
+     "chance": 2.732,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-6590.png"
+    },
+    {
+     "name": "Наклейка | Взрывная сила",
+     "type": "sticker",
+     "rarity": "rare",
+     "color": "",
+     "chance": 2.732,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-7894.png"
+    },
+    {
+     "name": "Наклейка | Череп Астартес",
+     "type": "sticker",
+     "rarity": "rare",
+     "color": "",
+     "chance": 2.732,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-9367.png"
+    },
+    {
+     "name": "Наклейка | Серебряные Черепа",
+     "type": "sticker",
+     "rarity": "rare",
+     "color": "",
+     "chance": 2.732,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-9376.png"
+    },
+    {
+     "name": "Наклейка | Орки 2",
+     "type": "sticker",
+     "rarity": "rare",
+     "color": "",
+     "chance": 2.732,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-9418.png"
+    },
+    {
+     "name": "Наклейка | Эльдар 2",
+     "type": "sticker",
+     "rarity": "rare",
+     "color": "",
+     "chance": 2.732,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-9430.png"
+    },
+    {
+     "name": "Наклейка | Отправлено с любовью",
+     "type": "sticker",
+     "rarity": "rare",
+     "color": "",
+     "chance": 2.732,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-9460.png"
+    },
+    {
+     "name": "Наклейка | Скелетное скелезвие",
+     "type": "sticker",
+     "rarity": "rare",
+     "color": "",
+     "chance": 2.732,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-9461.png"
+    },
+    {
+     "name": "Наклейка | Взрывоопасно",
+     "type": "sticker",
+     "rarity": "rare",
+     "color": "",
+     "chance": 2.732,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-11201.png"
+    },
+    {
+     "name": "Наклейка | Череп-ушки",
+     "type": "sticker",
+     "rarity": "rare",
+     "color": "",
+     "chance": 2.732,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-11210.png"
+    }
+   ]
+  },
+  {
+   "id": "capsule_holo",
+   "name": "Голографическая капсула",
+   "price": 250,
+   "from": null,
+   "to": null,
+   "drops": [
+    {
+     "name": "Наклейка | Ancient (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 0.166,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-1689.png"
+    },
+    {
+     "name": "Наклейка | Dust II (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 0.166,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-1690.png"
+    },
+    {
+     "name": "Наклейка | Nuke (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 0.166,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-1693.png"
+    },
+    {
+     "name": "Наклейка | Vertigo (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 0.166,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-1695.png"
+    },
+    {
+     "name": "Наклейка | Последняя Вэнс (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 0.166,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4612.png"
+    },
+    {
+     "name": "Наклейка | Здоровье (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 0.166,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4613.png"
+    },
+    {
+     "name": "Наклейка | Привет, AUG (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 0.166,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4652.png"
+    },
+    {
+     "name": "Наклейка | Привет, AWP (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 0.166,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4654.png"
+    },
+    {
+     "name": "Наклейка | Привет, ПП-19 «Бизон» (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 0.166,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4656.png"
+    },
+    {
+     "name": "Наклейка | Привет, CZ75-Auto (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 0.166,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4658.png"
+    },
+    {
+     "name": "Наклейка | Привет, FAMAS (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 0.166,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4660.png"
+    },
+    {
+     "name": "Наклейка | Привет, «Галиль» (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 0.166,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4662.png"
+    },
+    {
+     "name": "Наклейка | Привет, MAC-10 (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 0.166,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4668.png"
+    },
+    {
+     "name": "Наклейка | Привет, XM1014 (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 0.166,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4680.png"
+    },
+    {
+     "name": "Наклейка | Overpass (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 0.166,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-7890.png"
+    },
+    {
+     "name": "Наклейка | Чертова дюжина (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.665,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-26.png"
+    },
+    {
+     "name": "Наклейка | Круть (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.665,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-115.png"
+    },
+    {
+     "name": "Наклейка | Подрывник (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.665,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-272.png"
+    },
+    {
+     "name": "Наклейка | Кот удачи (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.665,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-279.png"
+    },
+    {
+     "name": "Наклейка | Бесшумный ниндзя (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.665,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-360.png"
+    },
+    {
+     "name": "Наклейка | Модный карп (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.665,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-2392.png"
+    },
+    {
+     "name": "Наклейка | Дракон-защитник (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.665,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-2394.png"
+    },
+    {
+     "name": "Наклейка | ИИ ПАК (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.665,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4918.png"
+    },
+    {
+     "name": "Наклейка | Большая волна (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.665,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4936.png"
+    },
+    {
+     "name": "Наклейка | Сёрфер-К — россыпь наклеек (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.665,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4950.png"
+    },
+    {
+     "name": "Наклейка | Камень, ножницы, бумага (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.665,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-5270.png"
+    },
+    {
+     "name": "Наклейка | Затерянные в дыму (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.665,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-7234.png"
+    },
+    {
+     "name": "Наклейка | Заводская упаковка (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.665,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-7252.png"
+    },
+    {
+     "name": "Наклейка | Разряд молнии (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.665,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-7902.png"
+    },
+    {
+     "name": "Наклейка | Взято не напрокат (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.665,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-9471.png"
+    },
+    {
+     "name": "Наклейка | Взгляд в небеса (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.665,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-9472.png"
+    },
+    {
+     "name": "Наклейка | Как новенький (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.665,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-9473.png"
+    },
+    {
+     "name": "Наклейка | Банан безумия (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.665,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-10334.png"
+    },
+    {
+     "name": "Наклейка | Брелки на удачу (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.665,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-10361.png"
+    },
+    {
+     "name": "Наклейка | Поп-звёздочка (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.665,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-11228.png"
+    },
+    {
+     "name": "Наклейка | Дистопический взгляд (лентикулярная)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.665,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-7245.png"
+    },
+    {
+     "name": "Наклейка | Ехидные глаза (лентикулярная)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.665,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-7918.png"
+    },
+    {
+     "name": "Наклейка | Рубиновая волна (лентикулярная)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.665,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-7926.png"
+    },
+    {
+     "name": "Наклейка | Неоновый СЦИ (лентикулярная)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.665,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-9478.png"
+    },
+    {
+     "name": "Наклейка | Пулетай (лентикулярная)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.665,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-9479.png"
+    },
+    {
+     "name": "Наклейка | Ананас на пицце (лентикулярная)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.665,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-10339.png"
+    },
+    {
+     "name": "Наклейка | Перцовая картечь (лентикулярная)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.665,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-10340.png"
+    },
+    {
+     "name": "Наклейка | НИТРО! (лентикулярная)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.665,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-10368.png"
+    },
+    {
+     "name": "Наклейка | Тусовщик (лентикулярная)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.665,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-11224.png"
+    },
+    {
+     "name": "Наклейка | Электрик-авеню (лентикулярная)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 0.665,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-11233.png"
+    },
+    {
+     "name": "Наклейка | Командная работа (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 2.216,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-116.png"
+    },
+    {
+     "name": "Наклейка | Борис (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 2.216,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-1632.png"
+    },
+    {
+     "name": "Наклейка | Джоан (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 2.216,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-1638.png"
+    },
+    {
+     "name": "Наклейка | Ненасытное пламя (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 2.216,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-2929.png"
+    },
+    {
+     "name": "Наклейка | Скрытный убийца (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 2.216,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4543.png"
+    },
+    {
+     "name": "Наклейка | Мастер Чиф (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 2.216,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4544.png"
+    },
+    {
+     "name": "Наклейка | Крепкие объятия (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 2.216,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4609.png"
+    },
+    {
+     "name": "Наклейка | Плохо нарисованная курица (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 2.216,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4810.png"
+    },
+    {
+     "name": "Наклейка | Плохо нарисованный агент ФБР (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 2.216,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4811.png"
+    },
+    {
+     "name": "Наклейка | Арбузная плавность (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 2.216,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4855.png"
+    },
+    {
+     "name": "Наклейка | Арбузное течение (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 2.216,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4861.png"
+    },
+    {
+     "name": "Наклейка | Арбузный стрейф (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 2.216,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4870.png"
+    },
+    {
+     "name": "Наклейка | Кристальный стрейф (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 2.216,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4871.png"
+    },
+    {
+     "name": "Наклейка | Я тебя вижу (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 2.216,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4897.png"
+    },
+    {
+     "name": "Наклейка | Среда выполнения (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 2.216,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4899.png"
+    },
+    {
+     "name": "Наклейка | Жидкий огонь (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 2.216,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4934.png"
+    },
+    {
+     "name": "Наклейка | Департамент тихих лапок (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 2.216,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-5264.png"
+    },
+    {
+     "name": "Наклейка | Раш террориста (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 2.216,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-5265.png"
+    },
+    {
+     "name": "Наклейка | cbble (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 2.216,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-5937.png"
+    },
+    {
+     "name": "Наклейка | Дымный угар (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 2.216,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-5940.png"
+    },
+    {
+     "name": "Наклейка | Скажи «сыр» (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 2.216,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-7915.png"
+    },
+    {
+     "name": "Наклейка | Ножевая серия (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 2.216,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-10329.png"
+    },
+    {
+     "name": "Наклейка | Контроль качества (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 2.216,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-10332.png"
+    },
+    {
+     "name": "Наклейка | Ультрафруктовый (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 2.216,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-10333.png"
+    },
+    {
+     "name": "Наклейка | Запуск двигателя (голографическая)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 2.216,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-10355.png"
+    },
+    {
+     "name": "Наклейка | Синий самоцвет (с блёстками)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 2.216,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-5935.png"
+    },
+    {
+     "name": "Наклейка | Взрывная сила (с блёстками)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 2.216,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-7899.png"
+    },
+    {
+     "name": "Наклейка | След от взрыва (с блёстками)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 2.216,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-7900.png"
+    },
+    {
+     "name": "Наклейка | Следы спецназа (с блёстками)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 2.216,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-9463.png"
+    },
+    {
+     "name": "Наклейка | Перегрузка (с блёстками)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 2.216,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-9464.png"
+    },
+    {
+     "name": "Наклейка | Эйсника (с блёстками)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 2.216,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-10326.png"
+    },
+    {
+     "name": "Наклейка | А по яблочку (с блёстками)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 2.216,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-10327.png"
+    },
+    {
+     "name": "Наклейка | Большая красная ракета (с блёстками)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 2.216,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-11216.png"
+    },
+    {
+     "name": "Наклейка | Без башни (с блёстками)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 2.216,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-11217.png"
+    },
+    {
+     "name": "Наклейка | Череп-ушки (с блёстками)",
+     "type": "sticker",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 2.216,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-11219.png"
+    }
+   ]
+  },
+  {
+   "id": "capsule_gold",
+   "name": "Золотая капсула",
+   "price": 700,
+   "from": null,
+   "to": null,
+   "drops": [
+    {
+     "name": "Наклейка | Ancient (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 1.961,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-1689.png"
+    },
+    {
+     "name": "Наклейка | Dust II (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 1.961,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-1690.png"
+    },
+    {
+     "name": "Наклейка | Nuke (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 1.961,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-1693.png"
+    },
+    {
+     "name": "Наклейка | Vertigo (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 1.961,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-1695.png"
+    },
+    {
+     "name": "Наклейка | Последняя Вэнс (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 1.961,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4612.png"
+    },
+    {
+     "name": "Наклейка | Здоровье (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 1.961,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4613.png"
+    },
+    {
+     "name": "Наклейка | Привет, AUG (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 1.961,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4652.png"
+    },
+    {
+     "name": "Наклейка | Привет, AWP (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 1.961,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4654.png"
+    },
+    {
+     "name": "Наклейка | Привет, ПП-19 «Бизон» (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 1.961,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4656.png"
+    },
+    {
+     "name": "Наклейка | Привет, CZ75-Auto (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 1.961,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4658.png"
+    },
+    {
+     "name": "Наклейка | Привет, FAMAS (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 1.961,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4660.png"
+    },
+    {
+     "name": "Наклейка | Привет, «Галиль» (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 1.961,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4662.png"
+    },
+    {
+     "name": "Наклейка | Привет, MAC-10 (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 1.961,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4668.png"
+    },
+    {
+     "name": "Наклейка | Привет, XM1014 (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 1.961,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4680.png"
+    },
+    {
+     "name": "Наклейка | Overpass (золотая)",
+     "type": "sticker",
+     "rarity": "ancient",
+     "color": "",
+     "chance": 1.961,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-7890.png"
+    },
+    {
+     "name": "Наклейка | Чертова дюжина (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 2.353,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-26.png"
+    },
+    {
+     "name": "Наклейка | Круть (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 2.353,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-115.png"
+    },
+    {
+     "name": "Наклейка | Подрывник (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 2.353,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-272.png"
+    },
+    {
+     "name": "Наклейка | Кот удачи (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 2.353,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-279.png"
+    },
+    {
+     "name": "Наклейка | Бесшумный ниндзя (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 2.353,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-360.png"
+    },
+    {
+     "name": "Наклейка | Модный карп (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 2.353,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-2392.png"
+    },
+    {
+     "name": "Наклейка | Дракон-защитник (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 2.353,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-2394.png"
+    },
+    {
+     "name": "Наклейка | ИИ ПАК (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 2.353,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4918.png"
+    },
+    {
+     "name": "Наклейка | Большая волна (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 2.353,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4936.png"
+    },
+    {
+     "name": "Наклейка | Сёрфер-К — россыпь наклеек (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 2.353,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-4950.png"
+    },
+    {
+     "name": "Наклейка | Камень, ножницы, бумага (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 2.353,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-5270.png"
+    },
+    {
+     "name": "Наклейка | Затерянные в дыму (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 2.353,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-7234.png"
+    },
+    {
+     "name": "Наклейка | Заводская упаковка (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 2.353,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-7252.png"
+    },
+    {
+     "name": "Наклейка | Разряд молнии (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 2.353,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-7902.png"
+    },
+    {
+     "name": "Наклейка | Взято не напрокат (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 2.353,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-9471.png"
+    },
+    {
+     "name": "Наклейка | Взгляд в небеса (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 2.353,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-9472.png"
+    },
+    {
+     "name": "Наклейка | Как новенький (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 2.353,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-9473.png"
+    },
+    {
+     "name": "Наклейка | Банан безумия (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 2.353,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-10334.png"
+    },
+    {
+     "name": "Наклейка | Брелки на удачу (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 2.353,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-10361.png"
+    },
+    {
+     "name": "Наклейка | Поп-звёздочка (металлическая)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 2.353,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-11228.png"
+    },
+    {
+     "name": "Наклейка | Дистопический взгляд (лентикулярная)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 2.353,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-7245.png"
+    },
+    {
+     "name": "Наклейка | Ехидные глаза (лентикулярная)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 2.353,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-7918.png"
+    },
+    {
+     "name": "Наклейка | Рубиновая волна (лентикулярная)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 2.353,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-7926.png"
+    },
+    {
+     "name": "Наклейка | Неоновый СЦИ (лентикулярная)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 2.353,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-9478.png"
+    },
+    {
+     "name": "Наклейка | Пулетай (лентикулярная)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 2.353,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-9479.png"
+    },
+    {
+     "name": "Наклейка | Ананас на пицце (лентикулярная)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 2.353,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-10339.png"
+    },
+    {
+     "name": "Наклейка | Перцовая картечь (лентикулярная)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 2.353,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-10340.png"
+    },
+    {
+     "name": "Наклейка | НИТРО! (лентикулярная)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 2.353,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-10368.png"
+    },
+    {
+     "name": "Наклейка | Тусовщик (лентикулярная)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 2.353,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-11224.png"
+    },
+    {
+     "name": "Наклейка | Электрик-авеню (лентикулярная)",
+     "type": "sticker",
+     "rarity": "legendary",
+     "color": "",
+     "chance": 2.353,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/sticker-11233.png"
+    }
+   ]
+  },
+  {
+   "id": "case_newyear",
+   "name": "Новогодний кейс",
+   "price": 300,
+   "from": "12-15",
+   "to": "01-15",
+   "drops": [
+    {
+     "name": "★ Керамбит | Градиент",
+     "type": "knife",
+     "rarity": "gold",
+     "color": "",
+     "chance": 0.513,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/weapon_knife_karambit-38.png"
+    },
+    {
+     "name": "Трейл «Радуга»",
+     "type": "trail",
+     "rarity": "ancient",
+     "color": "rainbow",
+     "chance": 4.103,
+     "image": ""
+    },
+    {
+     "name": "Крошка Кев",
+     "type": "agent",
+     "rarity": "mythical",
+     "color": "",
+     "chance": 8.205,
+     "image": "https://raw.githubusercontent.com/Nereziel/cs2-WeaponPaints/main/website/img/skins/agent-4728.png"
+    },
+    {
+     "name": "Эффект убийства «Кровавый столп»",
+     "type": "kill_effect",
+     "rarity": "legendary",
+     "color": "#ff2020",
+     "chance": 10.256,
+     "image": ""
+    },
+    {
+     "name": "Тег [Дед Мороз]",
+     "type": "chat_tag",
+     "rarity": "legendary",
+     "color": "Red",
+     "chance": 15.385,
+     "image": ""
+    },
+    {
+     "name": "Трейл «Пламя»",
+     "type": "trail",
+     "rarity": "rare",
+     "color": "#ff4020",
+     "chance": 30.769,
+     "image": ""
+    },
+    {
+     "name": "Окрас модели «Лёд»",
+     "type": "player_color",
+     "rarity": "rare",
+     "color": "#a0d8ff",
+     "chance": 30.769,
+     "image": ""
+    }
+   ]
+  }
+ ],
+ "daily": [
+  {
+   "Points": 20,
+   "CaseId": null
+  },
+  {
+   "Points": 30,
+   "CaseId": null
+  },
+  {
+   "Points": 40,
+   "CaseId": null
+  },
+  {
+   "Points": 50,
+   "CaseId": null
+  },
+  {
+   "Points": 70,
+   "CaseId": null
+  },
+  {
+   "Points": 90,
+   "CaseId": null
+  },
+  {
+   "Points": 150,
+   "CaseId": "case_cosmetic"
+  }
+ ],
+ "freeCase": "case_basic",
+ "points": {
+  "StartingPoints": 100,
+  "Kill": 5,
+  "HeadshotBonus": 2,
+  "Assist": 2,
+  "RoundWin": 3,
+  "Mvp": 5,
+  "PerMinutePlayed": 1,
+  "DuelWin": 3
+ },
+ "maxLevel": 100
+}

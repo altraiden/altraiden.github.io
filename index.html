@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CS2 Cases — паблик с кейсами и серверным инвентарём</title>
+  <meta name="description" content="Паблик CS2: зарабатывай поинты игрой, открывай кейсы, собирай скины и косметику в серверном инвентаре. Дуэли 1x1, уровни, ежедневные задания.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a class="logo" href="#top"><span class="logo-mark">◆</span> <span data-site="name">CS2 Cases</span></a>
+      <nav class="links">
+        <a href="#cases">Кейсы</a>
+        <a href="#features">Возможности</a>
+        <a href="#points">Поинты</a>
+        <a href="#commands">Команды</a>
+        <a href="#rules">Правила</a>
+      </nav>
+      <a class="btn btn-ghost" data-site="discord" href="#" target="_blank" rel="noopener">Discord</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-in">
+        <div class="hero-text">
+          <p class="eyebrow">Паблик CS2 · 24 слота</p>
+          <h1>Играй, копи поинты,<br><span class="accent">открывай кейсы</span></h1>
+          <p class="lead">Поинты начисляются за обычную игру: убийства, раунды, MVP, время на сервере. Тратишь их на кейсы со скинами, ножами, перчатками и своей косметикой, всё хранится в серверном инвентаре.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" id="connect" href="#">Подключиться</a>
+            <button class="btn btn-ghost" id="copy-ip" type="button">Скопировать IP</button>
+          </div>
+          <p class="status"><span class="dot" id="status-dot"></span><span id="status-text">Сервер скоро откроется</span></p>
+        </div>
+        <div class="hero-card" aria-hidden="true">
+          <div class="spin-window">
+            <div class="spin-track" id="hero-track"></div>
+            <div class="spin-mark"></div>
+          </div>
+          <p class="hero-card-cap">Рулетка открытия кейса</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="cases" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Кейсы</h2>
+          <p>Все шансы открыты. Нажми на кейс, чтобы увидеть содержимое и прокрутить демо-рулетку.</p>
+        </div>
+        <div class="case-grid" id="case-grid"></div>
+      </div>
+    </section>
+
+    <section id="features" class="section section-alt">
+      <div class="wrap">
+        <div class="section-head"><h2>Что есть на сервере</h2></div>
+        <div class="feature-grid">
+          <article class="feature"><h3>Кейсы и инвентарь</h3><p>13 кейсов и капсул. Износ, паттерн, StatTrak™, наклейки и брелоки на своём оружии. Примерка перед тем, как надеть.</p></article>
+          <article class="feature"><h3>Дуэли 1x1</h3><p>Остались один на один — сервер предложит дуэль с одинаковым оружием. Остальные ставят поинты на победителя.</p></article>
+          <article class="feature"><h3>Уровни</h3><p>Опыт за игру, уровень в чате и табе. Каждые 5 уровней — бесплатный кейс.</p></article>
+          <article class="feature"><h3>Задания и бонусы</h3><p>3 задания в день, бонус за серию входов и бесплатный кейс дня.</p></article>
+          <article class="feature"><h3>Своя косметика</h3><p>Трейлы, эффекты убийства, радужные ники и теги в чате, сообщения о входе.</p></article>
+          <article class="feature"><h3>Контракты</h3><p>10 ненужных предметов одной редкости меняются на 1 предмет редкостью выше.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="points" class="section">
+      <div class="wrap two-col">
+        <div>
+          <div class="section-head"><h2>Как заработать поинты</h2></div>
+          <table class="table" id="points-table"></table>
+          <p class="note">За ботов и в одиночку поинты не начисляются.</p>
+        </div>
+        <div>
+          <div class="section-head"><h2>Серия входов</h2></div>
+          <div class="streak" id="streak"></div>
+          <p class="note">Пропустил день — серия начинается заново.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="commands" class="section section-alt">
+      <div class="wrap">
+        <div class="section-head"><h2>Команды в чате</h2><p>Меню управляются кнопками: W/S — выбор, D — выбрать, R — закрыть.</p></div>
+        <div class="cmd-grid">
+          <div class="cmd"><code>!cases</code><span>кейсы</span></div>
+          <div class="cmd"><code>!inv</code><span>инвентарь</span></div>
+          <div class="cmd"><code>!free</code><span>бесплатный кейс</span></div>
+          <div class="cmd"><code>!daily</code><span>серия входов</span></div>
+          <div class="cmd"><code>!quests</code><span>задания</span></div>
+          <div class="cmd"><code>!level</code><span>уровень</span></div>
+          <div class="cmd"><code>!contract</code><span>контракт обмена</span></div>
+          <div class="cmd"><code>!points</code><span>мои поинты</span></div>
+          <div class="cmd"><code>!top</code><span>топ игроков</span></div>
+          <div class="cmd"><code>!bet</code><span>ставка на дуэль</span></div>
+          <div class="cmd"><code>!rtv</code><span>сменить карту</span></div>
+          <div class="cmd"><code>!nominate</code><span>предложить карту</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="rules" class="section">
+      <div class="wrap">
+        <div class="section-head"><h2>Правила</h2></div>
+        <ol class="rules">
+          <li>Читы, макросы и любые сторонние программы, дающие преимущество, — перманентный бан.</li>
+          <li>Без оскорблений, расизма и спама в чате и голосе.</li>
+          <li>Не мешай игре: никаких намеренных тимкиллов, блоков и фарма поинтов с твинков.</li>
+          <li>Баги и дюпы — сообщи администрации, использование ведёт к обнулению инвентаря.</li>
+          <li>Решение администрации окончательное.</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-in">
+      <span>© <span id="year"></span> <span data-site="name">CS2 Cases</span></span>
+      <span class="muted">Фан-сервер. Не связан с Valve Corporation. Поинты и предметы существуют только на сервере и не продаются.</span>
+    </div>
+  </footer>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="modal-close" type="button" aria-label="Закрыть">×</button>
+      <h3 id="modal-title"></h3>
+      <p class="muted" id="modal-sub"></p>
+      <div class="spin-window spin-big">
+        <div class="spin-track" id="modal-track"></div>
+        <div class="spin-mark"></div>
+      </div>
+      <div class="modal-actions">
+        <button class="btn btn-primary" id="modal-spin" type="button">Прокрутить (демо)</button>
+        <span class="muted" id="modal-result"></span>
+      </div>
+      <div class="drop-grid" id="modal-drops"></div>
+    </div>
+  </div>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
